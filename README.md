@@ -71,11 +71,9 @@
 - [`capos`](https://github.com/fwerkor/capos)
   Open-source server operating system with a friendlier web desktop and app ecosystem.
 
-- [`CID`](https://arxiv.org/abs/2608.10438)
-  Continuous Interaction Diffusion: A Diffusion-Native Runtime for Asynchronous Tool-Augmented Reasoning.
+- [CID](https://arxiv.org/abs/2608.10438) — Continuous Interaction Diffusion: A Diffusion-Native Runtime for Asynchronous Tool-Augmented Reasoning.
 
-- [`CacheReforge`](https://arxiv.org/abs/2609.30884)
-  CacheReforge: Bounded Recovery for Stale KV Caches under Evolving Adapters.
+- [CacheReforge](https://arxiv.org/abs/2609.30884): Bounded Recovery for Stale KV Caches under Evolving Adapters.
 
 ### Reach Out / 联系方式
 
