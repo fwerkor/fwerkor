@@ -62,24 +62,20 @@
 
 ### Featured Work / 代表项目
 
-- [`capos`](https://github.com/fwerkor/capos)
-  Open-source server operating system with a friendlier web desktop and app ecosystem.
-  
 - [`local-shell-mcp`](https://github.com/fwerkor/local-shell-mcp)
   A remote-capable MCP shell workspace for persistent coding agents and developer workflows.
-  
-- `lm-sv`
-  Tooling for stress-testing deep learning frameworks like MindSpore with generalized mutations.
-  
+
 - [`argosfs`](https://github.com/fwerkor/argosfs)
   A self-driving, erasure-coded multidisk Linux filesystem with FUSE, repair tooling, and health autopilot.
-  
-- [`write4print`](https://github.com/fwerkor/write4print)
-  A tool which can convert handwriting PDFs into a printable version.
-  
-- [`qorvexus`](https://github.com/fwerkor/qorvexus)
-  An always-on Go agent platform with tools, memory, social channels, and a built-in control panel.
-  
+
+- [`capos`](https://github.com/fwerkor/capos)
+  Open-source server operating system with a friendlier web desktop and app ecosystem.
+
+- [`CID`](https://arxiv.org/abs/2608.10438)
+  Continuous Interaction Diffusion: A Diffusion-Native Runtime for Asynchronous Tool-Augmented Reasoning.
+
+- [`CacheReforge`](https://arxiv.org/abs/2609.30884)
+  CacheReforge: Bounded Recovery for Stale KV Caches under Evolving Adapters.
 
 ### Reach Out / 联系方式
 
