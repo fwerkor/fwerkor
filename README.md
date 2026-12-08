@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/Website-fwerkor.com-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
   <a href="https://blog.fwerkor.com">
-    <img src="https://img.shields.io/badge/Blog-dreamtales%20%26%20notes-1f2937?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" />
+    <img src="https://img.shields.io/badge/Blog-Technical%20notes-1f2937?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" />
   </a>
   <a href="https://orcid.org/0009-0004-0317-2729">
     <img src="https://img.shields.io/badge/ORCID-0009--0004--0317--2729-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
@@ -30,11 +30,11 @@
 </p>
 
 <p align="center">
-  <strong>Castronaut</strong> builds open systems, large-model tooling, and small corners of the web that feel alive.
+  <strong>Castronaut</strong> works on systems, developer tooling, and large language models.
 </p>
 
 <p align="center">
-  <sub>Operating systems • developer tools • experiments • writing • dreamtales</sub>
+  <sub>Operating systems • developer tools • LLM infrastructure • writing</sub>
 </p>
 
 <p align="center">
@@ -50,8 +50,7 @@
 
 - Also known as `Cao Yuhang`.
 - Building things around `CapOS`, developer workflows, and large-model testing.
-- Interested in systems, web products, and the craft of turning ideas into usable tools.
-- I like projects that are practical, a little strange, and made with care.
+- Interested in systems, web development, and software engineering.
 
 ### What I Build / 我在做什么
 
@@ -81,11 +80,6 @@
 - Read more: [blog.fwerkor.com](https://blog.fwerkor.com)
 - Watch: [YouTube](https://www.youtube.com/@fwerkor)
 - Ping me: [Telegram](https://t.me/fwerkor) / [Email](mailto:caoyuhang@fwerkor.com)
-
-> As the last ship sailed towards the distant horizon,  
-> I sat there watching on a rock,  
-> my mind slowly drifting away,  
-> forming into my dreamtale.
 
 ## Signal / 足迹
 
