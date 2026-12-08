@@ -18,11 +18,12 @@ jobs:
       contents: write
     steps:
       - name: Generate metrics
-        uses: fwerkor/metrics@f960537287ba91be22eae28ba39745198041409b # Star history API compatibility
+        uses: fwerkor/metrics@0e4613a8dcede6f0d48b5a12bb741d059bfa5e7c # Star history and repository pagination fixes
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: fwerkor
           template: classic
+          repositories_batch: 10
 
           plugin_rss: true
           plugin_rss_source: https://blog.fwerkor.com/feed
